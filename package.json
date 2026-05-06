@@ -1,0 +1,35 @@
+{
+  "name": "whiteboard-interview",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.2.4",
+    "@vueuse/core": "^14.3.0",
+    "@vueuse/nuxt": "^14.3.0",
+    "dayjs": "^1.11.20",
+    "nuxt": "^4.4.4",
+    "pug": "^3.0.4",
+    "stylus": "^0.64.0",
+    "tailwindcss": "^4.2.4",
+    "vue": "^3.5.33",
+    "vue-router": "^5.0.6"
+  },
+  "devDependencies": {
+    "@nuxt/test-utils": "^4.0.3",
+    "@types/pug": "^2.0.10",
+    "@types/stylus": "^0.48.43",
+    "@vue/language-plugin-pug": "^3.2.8",
+    "@vue/test-utils": "^2.4.10",
+    "happy-dom": "^20.9.0",
+    "playwright-core": "^1.59.1",
+    "vitest": "^4.1.5"
+  }
+}
